@@ -1,0 +1,9 @@
+.alert-card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 16px; transition: var(--transition); }
+.alert-card-active { border-color: var(--danger); background: #fff5f5; animation: alert-glow 2s infinite; }
+[data-theme="dark"] .alert-card-active { background: #2d1515; }
+@keyframes alert-glow { 0%, 100% { box-shadow: 0 0 0 0 rgba(220,38,38,0.2); } 50% { box-shadow: 0 0 0 6px rgba(220,38,38,0); } }
+.alert-card-header { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 8px; flex-wrap: wrap; gap: 8px; }
+.alert-time { font-size: 0.8rem; color: var(--text-muted); margin-top: 4px; }
+.alert-coords { font-size: 0.8rem; color: var(--text-secondary); }
+.alert-address { font-size: 0.85rem; color: var(--text-secondary); margin-bottom: 12px; }
+.alert-card-actions { display: flex; gap: 8px; flex-wrap: wrap; }

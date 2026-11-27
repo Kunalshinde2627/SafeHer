@@ -1,0 +1,10 @@
+.contact-card { display: flex; align-items: center; gap: 16px; padding: 16px; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); transition: var(--transition); }
+.contact-card:hover { box-shadow: var(--shadow-md); }
+.contact-primary { border-color: var(--primary); background: #faf5ff; }
+[data-theme="dark"] .contact-primary { background: #1e1b4b; }
+.contact-avatar { width: 48px; height: 48px; border-radius: 50%; background: linear-gradient(135deg, var(--primary), var(--secondary)); color: white; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 1.2rem; flex-shrink: 0; }
+.contact-info { flex: 1; min-width: 0; }
+.contact-name { font-weight: 700; color: var(--text); display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 4px; }
+.contact-detail { font-size: 0.85rem; color: var(--text-secondary); margin-top: 2px; }
+.contact-actions { display: flex; gap: 4px; flex-shrink: 0; }
+.contact-delete:hover { color: var(--danger) !important; }

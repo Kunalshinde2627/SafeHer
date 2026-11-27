@@ -1,0 +1,8 @@
+.hospital-card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 16px; position: relative; transition: var(--transition); }
+.hospital-card:hover { box-shadow: var(--shadow-md); transform: translateY(-2px); }
+.demo-badge { position: absolute; top: 8px; right: 8px; background: var(--warning-light); color: var(--warning); font-size: 0.7rem; padding: 2px 8px; border-radius: 10px; font-weight: 600; }
+.hospital-header { display: flex; align-items: flex-start; gap: 12px; margin-bottom: 12px; }
+.hospital-icon { font-size: 1.8rem; }
+.hospital-name { font-weight: 700; color: var(--text); margin-bottom: 4px; }
+.hospital-details { display: flex; flex-direction: column; gap: 4px; font-size: 0.85rem; color: var(--text-secondary); margin-bottom: 12px; }
+.hospital-actions { display: flex; gap: 8px; }

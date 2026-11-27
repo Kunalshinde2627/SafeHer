@@ -1,0 +1,10 @@
+.resource-section { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden; }
+.resource-category { padding: 16px 20px; font-size: 1rem; font-weight: 700; background: var(--surface-2); border-bottom: 1px solid var(--border); }
+.resource-item { border-bottom: 1px solid var(--border-light); }
+.resource-item:last-child { border-bottom: none; }
+.resource-question { width: 100%; display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 14px 20px; background: none; border: none; cursor: pointer; text-align: left; font-size: 0.9rem; font-weight: 600; color: var(--text); transition: var(--transition); }
+.resource-question:hover { background: var(--surface-2); }
+.resource-chevron { font-size: 0.7rem; color: var(--text-muted); flex-shrink: 0; }
+.resource-answer { padding: 0 20px 16px; font-size: 0.875rem; color: var(--text-secondary); line-height: 1.7; }
+.resource-item.open .resource-question { color: var(--primary); background: #f5f3ff; }
+[data-theme="dark"] .resource-item.open .resource-question { background: #1e1b4b; }

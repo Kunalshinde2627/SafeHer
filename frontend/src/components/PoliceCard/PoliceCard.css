@@ -1,0 +1,9 @@
+.police-card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 16px; position: relative; transition: var(--transition); }
+.police-card:hover { box-shadow: var(--shadow-md); transform: translateY(-2px); }
+.demo-badge { position: absolute; top: 8px; right: 8px; background: var(--warning-light); color: var(--warning); font-size: 0.7rem; padding: 2px 8px; border-radius: 10px; font-weight: 600; }
+.police-header { display: flex; align-items: flex-start; gap: 12px; margin-bottom: 12px; }
+.police-icon { font-size: 1.8rem; }
+.police-name { font-weight: 700; color: var(--text); margin-bottom: 2px; }
+.police-distance { font-size: 0.85rem; color: var(--text-secondary); }
+.police-details { display: flex; flex-direction: column; gap: 4px; font-size: 0.85rem; color: var(--text-secondary); margin-bottom: 12px; }
+.police-actions { display: flex; gap: 8px; flex-wrap: wrap; }

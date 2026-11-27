@@ -1,0 +1,2 @@
+.admin-alert-row { display: flex; justify-content: space-between; align-items: center; padding: 12px; background: var(--danger-light); border: 1px solid #fca5a5; border-radius: var(--radius-sm); gap: 12px; }
+[data-theme="dark"] .admin-alert-row { background: #2d1515; border-color: #7f1d1d; }

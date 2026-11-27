@@ -1,0 +1,40 @@
+@media (max-width: 1200px) {
+  .grid-4 { grid-template-columns: repeat(2, 1fr); }
+  .quick-actions { grid-template-columns: repeat(4, 1fr); }
+}
+
+@media (max-width: 1024px) {
+  .grid-3 { grid-template-columns: repeat(2, 1fr); }
+  .main-content { margin-left: 0; }
+  .sidebar-overlay { display: block; }
+}
+
+@media (max-width: 768px) {
+  .page-content { padding: 16px; }
+  .grid-2, .grid-3, .grid-4 { grid-template-columns: 1fr; }
+  .quick-actions { grid-template-columns: repeat(4, 1fr); gap: 8px; }
+  .quick-action-btn { padding: 12px 4px; font-size: 0.7rem; }
+  .quick-action-btn .qa-icon { font-size: 1.2rem; }
+  .form-row { grid-template-columns: 1fr; }
+  .card { padding: 16px; }
+  .auth-card { padding: 24px; }
+  .sos-btn { width: 120px; height: 120px; }
+  .page-header h1 { font-size: 1.4rem; }
+  .stat-card .stat-value { font-size: 1.6rem; }
+  .sos-active-banner { flex-direction: column; gap: 12px; text-align: center; }
+  table { font-size: 0.8rem; }
+  th, td { padding: 10px 12px; }
+}
+
+@media (max-width: 480px) {
+  .quick-actions { grid-template-columns: repeat(4, 1fr); gap: 6px; }
+  .quick-action-btn { padding: 10px 2px; font-size: 0.65rem; }
+  .btn-lg { padding: 12px 20px; font-size: 0.9rem; }
+  .countdown-number { font-size: 4rem; }
+  .timer-display { font-size: 2.5rem; }
+}
+
+@media (max-width: 360px) {
+  .quick-actions { grid-template-columns: repeat(4, 1fr); }
+  .sos-btn { width: 100px; height: 100px; }
+}
